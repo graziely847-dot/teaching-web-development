@@ -22,7 +22,7 @@
 
 ## Ideias para depois
 
-- [ ] ________________________________________________________________
-- [ ] ________________________________________________________________
-- [ ] ________________________________________________________________
+- [ ] adicionar uma lista de assuntos para a próxima sessão;
+- [ ] permitir definir a duração do estudo;
+- [ ] salvar o histórico de sessões concluídas.
 
