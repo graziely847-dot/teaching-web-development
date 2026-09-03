@@ -1,24 +1,24 @@
-# Backlog inicial
+# Backlog do painel de estudos
 
-> Este é um exemplo inicial. A equipe deve adaptar as histórias ao problema escolhido e manter a ordem de prioridade.
+> Histórias priorizadas para uma página simples de organização da próxima sessão de estudos.
 
-## P1 — Entender a proposta
+## P1 — Definir o próximo estudo
 
-**Como** visitante, **quero** compreender a proposta **para** saber qual problema o projeto pretende resolver.
+**Como** estudante, **quero** identificar o próximo assunto **para** começar meus estudos sem perder tempo.
 
-**Critério observável:** título e descrição aparecem sem erros na página.
+**Critério observável:** a página apresenta claramente o propósito do painel.
 
-## P2 — Registrar interesse
+## P2 — Iniciar uma sessão
 
-**Como** visitante, **quero** marcar interesse **para** indicar que a proposta é relevante para mim.
+**Como** estudante, **quero** iniciar uma sessão de estudos **para** transformar meu planejamento em ação.
 
-**Critério observável:** o botão produz uma confirmação visível.
+**Critério observável:** o botão de início está disponível e produz uma confirmação visível.
 
-## P3 — Receber retorno da ação
+## P3 — Confirmar o início
 
-**Como** visitante, **quero** visualizar uma mensagem **para** saber que meu clique foi reconhecido.
+**Como** estudante, **quero** receber uma confirmação **para** saber que a sessão foi registrada na tela.
 
-**Critério observável:** o texto de status muda após o clique.
+**Critério observável:** o texto de status muda para “Sessão de estudos iniciada.” após o clique.
 
 ## Ideias para depois
 
