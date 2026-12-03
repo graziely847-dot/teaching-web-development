@@ -29,10 +29,10 @@ Para a entrega, o comando de commit, a definição de pronto e o ticket de saíd
 
 Ao abrir o projeto por um servidor HTTP local, a página deve apresentar:
 
-- o título `Projeto Integrador Web`;
-- o estado inicial `Ideia em validação.`;
-- o botão `Marcar interesse`;
-- a mensagem `Interesse registrado.` após o clique.
+- o título `Meu Painel de Estudos`;
+- o estado inicial `Pronto para começar.`;
+- o botão `Começar estudos`;
+- a mensagem `Sessão de estudos iniciada.` após o clique.
 
 ## Estrutura
 
