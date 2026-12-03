@@ -1,9 +1,39 @@
+<script setup>
+import { ref } from 'vue'
+
+defineProps({
+  label: {
+    type: String,
+    required: true,
+  },
+  title: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+})
+
+const emit = defineEmits(['interest'])
+const marked = ref(false)
+
+function markInterest() {
+  if (marked.value) return
+  marked.value = true
+  emit('interest')
+}
+</script>
+
 <template>
   <article class="project-card">
-    <p class="label">Desafio inicial</p>
-    <h2>Problema observado</h2>
-    <p>Como tornar as informações do projeto mais claras para a comunidade?</p>
-    <button type="button">Marcar interesse</button>
+    <p class="label">{{ label }}</p>
+    <h2>{{ title }}</h2>
+    <p>{{ description }}</p>
+    <button type="button" :disabled="marked" @click="markInterest">
+      {{ marked ? 'Interesse marcado' : 'Marcar interesse' }}
+    </button>
   </article>
 </template>
 
@@ -44,6 +74,11 @@ button {
 
 button:hover {
   background: #004522;
+}
+
+button:disabled {
+  cursor: default;
+  background: #6b7f72;
 }
 
 button:focus-visible {

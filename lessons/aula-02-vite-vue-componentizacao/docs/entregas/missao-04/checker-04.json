@@ -1,0 +1,135 @@
+{
+  "schema": "ifma.web.checker04",
+  "version": "1.0.0",
+  "at": "2026-12-03T23:47:32.898Z",
+  "url": "http://127.0.0.1:5173",
+  "environment": {
+    "node": "v24.19.0",
+    "platform": "win32",
+    "browser": "158.0.8127.89"
+  },
+  "scope": "Testes de comportamento observável. Comunicação ao pai é observada pelo resumo, não interceptada como tráfego de rede.",
+  "manualReview": [
+    "Separação de responsabilidades e integração do componente.",
+    "Nomes/estilos personalizados, clareza das mensagens e contexto.",
+    "Foco visível, contraste e compreensão individual.",
+    "Autoria e correspondência do commit entregue."
+  ],
+  "tests": [
+    {
+      "id": "T01",
+      "input": "Submeter título e descrição vazios.",
+      "expected": "Dois erros, nenhum registro e total inalterado.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T02",
+      "input": "Submeter somente espaços nos dois campos.",
+      "expected": "Tratar como vazio; não registrar.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T03",
+      "input": "Título com 4, 5, 60 e 61 caracteres; descrição válida.",
+      "expected": "Rejeitar 4 e 61; aceitar 5 e 60.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T04",
+      "input": "Descrição com 14, 15, 300 e 301 caracteres; título válido.",
+      "expected": "Rejeitar 14 e 301; aceitar 15 e 300.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T05",
+      "input": "Registrar textos com espaços externos e internos.",
+      "expected": "Remover espaços externos; preservar os internos nos dados recebidos.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T06",
+      "input": "Título inválido e descrição válida; depois inverter.",
+      "expected": "Erro só no campo inválido; preservar os dois textos.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T07",
+      "input": "Corrigir um campo após erro; submeter novamente.",
+      "expected": "Apagar o erro antigo do campo editado; confirmar um registro válido.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T08",
+      "input": "Registrar por clique e depois por Enter no input.",
+      "expected": "Um incremento por submissão, sem recarregamento.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T09",
+      "input": "Pressionar Enter no textarea.",
+      "expected": "Inserir uma quebra de linha; não registrar.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T10",
+      "input": "Limpar durante preenchimento ou após erros/sucesso.",
+      "expected": "Campos e mensagens vazios; resumo do App preservado.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T11",
+      "input": "Registrar válido e clicar novamente após a limpeza.",
+      "expected": "Não duplicar; a segunda tentativa vazia não incrementa.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T12",
+      "input": "Registrar duas sugestões diferentes.",
+      "expected": "Total 2 e última sugestão igual ao segundo envio.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T13",
+      "input": "Usar dois cartões de interesse antes/depois de registrar.",
+      "expected": "Estados independentes, bloqueio por cartão e resumo de interesses preservados.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T14",
+      "input": "Usar Tab, rótulos, mensagens e foco.",
+      "expected": "Associação label/campo/erro correta; operação por teclado; foco perceptível.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T15",
+      "input": "Recarregar o aplicativo.",
+      "expected": "Estado da sessão reiniciado, sem persistência.",
+      "status": "PASS",
+      "observed": "Comportamento esperado observado no navegador."
+    },
+    {
+      "id": "T16",
+      "input": "Executar o build no ambiente preparado.",
+      "expected": "Build concluído; indisponibilidade do ambiente é NÃO VERIFICADO, não aprovação.",
+      "status": "PASS",
+      "observed": "\u001b[36mvite v8.2.1 \u001b[32mbuilding client environment for production...\u001b[36m\u001b[39m\n\u001b[2K\rtransforming...✓ 21 modules transformed.\nrendering chunks...\ncomputing gzip size...\n../../../AppData/Local/Temp/ifma-web-build-ebIH3h/index.html                  0.65 kB │ gzip:  0.39 kB\n../../../AppData/Local/Temp/ifma-web-build-ebIH3h/assets/index-CW0_bnrl.css   2.97 kB │ gzip:  0.98 kB\n../../../AppData/Local/Temp/ifma-web-build-ebIH3h/assets/index-DUrz_gE9.js   68.17 kB │ gzip: 26.76 kB\n\n\u001b[32m✓ built in 1.27s\u001b[39m\n\n"
+    }
+  ],
+  "protectedFilesUnchanged": true,
+  "result": "PASS",
+  "officialGrade": null
+}
